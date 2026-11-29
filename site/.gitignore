@@ -1,0 +1,20 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+.vocs/
+
+# Written by scripts/sync.mjs on every dev/build run
+src/generated/
+src/pages/protocol/
+src/pages/audit/
+src/pages/security/
+src/pages/deployments.md
+src/pages/governance.md
+src/pages/trade.md
+src/pages/fill.md
+src/pages/liquidity.md
+src/pages/integrate.md
+src/pages/reference/src/
+public/assets/
+public/deployments.json
+src/pages.gen.ts
